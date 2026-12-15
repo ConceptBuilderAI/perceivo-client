@@ -63,7 +63,7 @@ dev = [
 # one, never a dependency refresh.
 codegen = [
     "datamodel-code-generator[http]==0.83.0",
-    "black==26.5.1",
+    "black==26.12.0",
     "isort==8.0.1",
 ]
 
