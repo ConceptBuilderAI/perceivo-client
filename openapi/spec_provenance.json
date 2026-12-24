@@ -15,7 +15,7 @@
   "generator": {
     "code_generator": "datamodel-code-generator==0.83.0",
     "code_formatters": [
-      "black==26.5.1",
+      "black==26.10.1",
       "isort==8.0.1"
     ]
   }
